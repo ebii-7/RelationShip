@@ -1,0 +1,21 @@
+### Create
+POST http://localhost:8080/persons
+
+### Get all (pagination + filter + sort)
+GET http://localhost:8080/persons?page=0&size=5&sort=name,desc
+
+### Get by ID
+GET http://localhost:8080/persons/1
+
+### Update
+PUT http://localhost:8080/persons/1
+
+### delete
+DELETE http://localhost:8080/persons/1
+Content-Type: application/json
+
+{ "name": "Jhon Updated",
+  "passportNumber": "A999",
+  "phoneNumbers": ["999-888"],
+  "roleNames": ["ADMIN"]
+}
